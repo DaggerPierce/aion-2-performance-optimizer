@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://daggerpierce.github.io/aion-2-performance-optimizer/sitemap.xml

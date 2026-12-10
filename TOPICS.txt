@@ -1,0 +1,16 @@
+aion-2
+aion-2-windows
+aion-2-offline
+aion-2-tool
+mmorpg
+performance-optimizer
+config-optimizer
+fps
+aion-2-graphics-settings
+aion-2-performance-presets
+aion-2-config-tweaker
+aion-2-performance-optimizer
+aion-2-performance-optimizer-windows
+aion-2-optimizer
+aion-2-graphics-presets
+aion-2-shader-cache-cleanup
